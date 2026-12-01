@@ -19,7 +19,7 @@ const en = {
     lightmode: "Light",
     platforms: "Platforms",
     copyright: "© 2026 Bsoulmindy. All rights reserved.",
-    update_date: "Last updated : 10 Oct 2026",
+    update_date: "Last updated : 1 Dec 2026",
 };
 
 export default en;

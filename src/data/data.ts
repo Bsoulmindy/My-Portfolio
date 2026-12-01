@@ -173,8 +173,8 @@ export const personalProjects = [
         tags: [
             {
                 text: {
-                    en: "v0.3.x (Alpha)",
-                    fr: "v0.3.x (Alpha)",
+                    en: "v0.4.x (Alpha)",
+                    fr: "v0.4.x (Alpha)",
                 },
                 backgroundColor: "#4D4D4D",
                 textColor: "white",
